@@ -25,6 +25,7 @@ touch "$WT/.nojekyll"
 # guard: refuse to ship a build without the design-v2 markers
 grep -q donut "$WT/index.html" || { echo "index.html missing donut marker — aborting deploy" >&2; exit 1; }
 grep -q "fonts/" "$WT/index.html" || { echo "index.html missing font refs — aborting deploy" >&2; exit 1; }
+test -f "$WT/sample-private-report.html" || { echo "sample-private-report.html missing — aborting deploy" >&2; exit 1; }
 
 cd "$WT"
 git add -A

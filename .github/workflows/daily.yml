@@ -45,6 +45,7 @@ jobs:
           cp -a site/. /tmp/mcphi-ghp/
           touch /tmp/mcphi-ghp/.nojekyll
           grep -q donut /tmp/mcphi-ghp/index.html   # guard: refuse stale builds
+          test -f /tmp/mcphi-ghp/sample-private-report.html   # guard: sample report always ships
           cd /tmp/mcphi-ghp
           git add -A
           git commit -m "deploy: MCP Health Index $(date -u +%FT%TZ)" || echo "no changes"

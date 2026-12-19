@@ -15,6 +15,7 @@ Output:
   site/summary.html      how tests are run, environment, failure-mode breakdown
   site/badges/<slug>.svg   embeddable badges
   site/fonts/*.woff2     vendored variable fonts (copied from assets/fonts/)
+  site/sample-private-report.html  public real sample report (copied from assets/)
   site/site.js           theme toggle + reveal + donut + count-up + sort
   site/data.json         full machine-readable results (shape unchanged)
   site/style.css
@@ -37,6 +38,7 @@ from harness import badges, db  # noqa: E402
 
 FONTS_DIR = Path(__file__).resolve().parent / "assets" / "fonts"
 FONT_FILES = ("inter-var.woff2", "jetbrainsmono-var.woff2", "spacegrotesk-var.woff2")
+SAMPLE_REPORT = Path(__file__).resolve().parent / "assets" / "sample-private-report.html"
 
 DEFAULT_BASE = "https://vedanshio.github.io/mcp-health"
 GITHUB_REPO = "vedanshio/mcp-health"
@@ -502,7 +504,7 @@ next batch — results appear on this site within ~24h. No signup, no cost.
 
 <h2>Need a private, config-aware run?</h2>
 <div class="card">
-<strong>Private report — $19, paid in BTC/ETH/SOL, delivered by email.</strong>
+<strong>Private report — $19, paid in BTC/ETH/SOL (stablecoins accepted), delivered by email.</strong>
 <p>The public index measures zero-config bootability with inert credentials. A private
 report runs your package with your own non-secret configuration and diagnoses the exact
 failure point:</p>
@@ -883,6 +885,11 @@ def main() -> int:
         detail_page(r, out, args.base_url)
     (out / "style.css").write_text(CSS, encoding="utf-8")
     (out / "site.js").write_text(SITE_JS, encoding="utf-8")
+    # The sample report is linked from the methodology page; keep it tracked in
+    # assets/ and copy it every build so clean CI checkouts can't drop it.
+    if not SAMPLE_REPORT.is_file():
+        raise SystemExit(f"sample report missing: {SAMPLE_REPORT}")
+    (out / "sample-private-report.html").write_bytes(SAMPLE_REPORT.read_bytes())
     print(f"site: wrote {len(rows)} server pages, badges, index, methodology, badges page, "
           f"{n_og} og images, fonts, site.js → {out}/")
     con.close()
