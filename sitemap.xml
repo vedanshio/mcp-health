@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vedanshio.github.io/mcp-health/index.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/summary.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/badges.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/data.json</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/index.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/methodology.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/summary.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/badges.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/data.json</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/koala73-worldmonitor.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/upstash-context7.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -31,90 +31,90 @@
   <url><loc>https://vedanshio.github.io/mcp-health/server/antvis-mcp-server-chart.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/samuelgursky-davinci-resolve-mcp.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thetahealth-mirobody.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomous.harness-harness.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/agency.extremely-agency.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/agency.kesey-pretrip.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.2kw-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.achromat-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.adeu-adeu.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.adtest-adtest-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aetherwealth-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aetherya-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agent-bev-bev-door.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agenticaffiliate-affiliate-networks-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agenttrust-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-agentops.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-bestiary.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-browser-workflow.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-compose.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-edge-finance.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-edge-market.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-locale.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-matchpoint.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-mediakit.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-model-router.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-prooflayer.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-retail.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-rollforge.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-statline.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-synthforge.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-web-probe.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-wordmint.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aimentiontracker-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.ankimcp-anki-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.annsa-annsa.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.anomalyarmor-armor-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.anyforge-anyforge.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aquex-reasonbook.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aquex-stage1.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.arcangel-arcangel.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.arsentev-contextburn.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.atmy-air-quality.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.attestari-attestari.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.augmentev-fabric-verify.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.auten-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-contextlayer-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-ctxl.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-ctxl-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomad-computeback.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomad-travel.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bizmuse-bizmuse.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bolthub-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bolthub-registry.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.borealhost-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bourdon-bourdon.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bowmark-bowmark.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.buywhere-buywhere-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.callmcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.candlefeed-candlefeed-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.certscore-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.chainhilt-wallet.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.chronary-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.circulara-plugin.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clarx-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clawfetch-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clelp-clelp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-clize.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-domains.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-inbox.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-sites.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-storefront.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.codenib-codenib.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomous.harness-harness.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/agency.extremely-agency.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/agency.kesey-pretrip.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.2kw-mcp-server.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.achromat-mcp-server.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.adeu-adeu.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.adtest-adtest-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aetherwealth-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aetherya-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agent-bev-bev-door.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agenticaffiliate-affiliate-networks-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agenttrust-mcp-server.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-agentops.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-bestiary.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-browser-workflow.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-compose.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-edge-finance.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-edge-market.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-locale.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-matchpoint.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-mediakit.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-model-router.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-prooflayer.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-retail.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-rollforge.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-statline.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-synthforge.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-web-probe.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.agentutility-mcp-wordmint.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aimentiontracker-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.ankimcp-anki-mcp-server.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.annsa-annsa.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.anomalyarmor-armor-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.anyforge-anyforge.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aquex-reasonbook.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.aquex-stage1.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.arcangel-arcangel.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.arsentev-contextburn.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.atmy-air-quality.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.attestari-attestari.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.augmentev-fabric-verify.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.auten-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-contextlayer-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-ctxl.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autoblocks-ctxl-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomad-computeback.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.autonomad-travel.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bizmuse-bizmuse.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bolthub-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bolthub-registry.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.borealhost-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bourdon-bourdon.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.bowmark-bowmark.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.buywhere-buywhere-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.callmcp-server.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.candlefeed-candlefeed-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.certscore-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.chainhilt-wallet.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.chronary-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.circulara-plugin.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clarx-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clawfetch-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clelp-clelp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-clize.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-domains.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-inbox.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-sites.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.clize-storefront.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.codenib-codenib.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.cookwala-cookwala.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.counterparts-memory.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.cueapi-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.datavidence-datavidence-financials.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.decimal-registry.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deepdna-local.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deinai-creator-skill.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deinai-creator-skill-v2.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.cueapi-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.datavidence-datavidence-financials.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.decimal-registry.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deepdna-local.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deinai-creator-skill.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.deinai-creator-skill-v2.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.demomagic-interactive-video-guide.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dimensions-analytics-mcp.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-apprise-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-arcane-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-apprise-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-arcane-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-cortex.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-cortex-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-gotify-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-cortex-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-gotify-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-labby.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-rapprise.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-rarcane.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -124,14 +124,14 @@
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-rytdl.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-soma.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-synapse.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-synapse-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-tailscale-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unifi-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-synapse-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-tailscale-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unifi-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unraid.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unraid-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unraid-rmcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unraid-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-unraid-rmcp.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-yarr.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-yarr-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-yarr-mcp.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dinglebear-ytdl-rmcp.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.doublespeed-mcp.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.dxpert-mcp.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -148,7 +148,7 @@
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.flydocs-flydocs.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.formachines-errata.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.foura-mcp.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.gateco-gateco.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.gateco-gateco.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.gency-gency-mcp.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.gessa-mcp-server.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.getfacade-mcp.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -274,94 +274,94 @@
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sentfrom-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sentvia-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shawndurrani-mcp-merchant.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shipeasy-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shiplight-shiplight.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shipeasy-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shiplight-shiplight.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shippp-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shiwake-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shumi-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.shumi-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.signal8-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sinogate-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.skilltotal-skilltotal.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.skyelight-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.smartmemory-compose-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.smartmemory-compose-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.smartmemory-smartmemory-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.smartmemory-stratum-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.smartmemory-stratum-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.snapdiff-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.snowsure-snow.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.social-api-socialapi.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.solwyn-solwyn.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sovantica-engrava.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sovantica-engrava.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spiderbrain-spiderbrain.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-gate.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-leads.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-mail.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-media.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-publish.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-leads.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-mail.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-media.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.spideriq-publish.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.ssid-ssid-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.starreel-starreel.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.starreel-starreel.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.starsinger-starsinger-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://vedanshio.github.io/mcp-health/server/ai.sugra-api-mcp.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.synchronex-mcp-proxy.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.takara-miru.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tanvo-tanvo-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.telbase-deploy.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tensorfeed-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tensorfeed-x402-base-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.testiv-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.textile-designer-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thedesignagent-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thiri-chord-intelligence.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thrain-blackout.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thrain-spotlight.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tokonomix-council.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.toolprint-hypertool-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-ceo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cfo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-coo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cpo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cro.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cso.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cto.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.traderouter-trade-router-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tradesearcher-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.trags-poppy.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.trustysquire-trusty-squire.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.turnsignal-turnsignal.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tuteliq-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.txscribe-txscribe.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.unpaper-cli.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.usebuy-buy.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.userintuition-research.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.usestring-web-access.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vaaya-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vanticlabs-vantic.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.varg-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.variel-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.veida-veida-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verifox-email-verifier.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verlon-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verticalmarketplace-vertical-marketplace.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.veyora-veyora.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vidofy-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voris.mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voxell-forge.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voxplo-voxplo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vruum-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wavespeed-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.webhound-webhound.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.webuplink-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wild-card-deepcontext.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wilm-wilma.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.windsock-windsock.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wiro-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.withone-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.workpods-agent-ready.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.workpods-local-seo.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wpconvert-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zendiq-mcp.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zens-call-grokbot.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zensation-zenbrain.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zihin-mcp-server.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zils-zils.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://vedanshio.github.io/mcp-health/server/app.3dstreet-3dstreet.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.synchronex-mcp-proxy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.takara-miru.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tanvo-tanvo-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.telbase-deploy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tensorfeed-mcp-server.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tensorfeed-x402-base-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.testiv-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.textile-designer-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thedesignagent-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thiri-chord-intelligence.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thrain-blackout.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.thrain-spotlight.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tokonomix-council.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.toolprint-hypertool-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-ceo.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cfo.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-coo.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cpo.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cro.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cso.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.topy-cto.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.traderouter-trade-router-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tradesearcher-mcp-server.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.trags-poppy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.trustysquire-trusty-squire.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.turnsignal-turnsignal.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.tuteliq-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.txscribe-txscribe.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.unpaper-cli.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.usebuy-buy.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.userintuition-research.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.usestring-web-access.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vaaya-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vanticlabs-vantic.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.varg-mcp.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.variel-mcp-server.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.veida-veida-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verifox-email-verifier.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verlon-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.verticalmarketplace-vertical-marketplace.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.veyora-veyora.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vidofy-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voris.mcp-server.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voxell-forge.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.voxplo-voxplo.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.vruum-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wavespeed-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.webhound-webhound.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.webuplink-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wild-card-deepcontext.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wilm-wilma.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.windsock-windsock.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wiro-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.withone-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.workpods-agent-ready.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.workpods-local-seo.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.wpconvert-mcp.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zendiq-mcp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zens-call-grokbot.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zensation-zenbrain.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zihin-mcp-server.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/ai.zils-zils.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vedanshio.github.io/mcp-health/server/app.3dstreet-3dstreet.html</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
