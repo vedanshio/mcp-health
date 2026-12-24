@@ -41,7 +41,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-meta">
 <h1>ai.thrain/blackout</h1>
 <p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-13</strong> · full run took 33.06s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<span class="dotsep">·</span> last tested <strong>2026-12-19</strong> · full run took 28.30s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.thrain-blackout.svg" alt="badge" width="208" height="20">
 </div>
@@ -55,13 +55,13 @@ document.documentElement.dataset.theme=t;})();</script>
 <pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl mut">nternal::MarkCompactCollector::EvacuatePagesInParallel() [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">12: 0x7d589bf146fb v8::internal::MarkCompactCollector::Evacuate() [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">13: 0x7d589bf15193 v8::internal::MarkCompactCollector::CollectGarbage() [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">14: 0x7d589becfdbb v8::internal::Heap::MarkCompact() [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">15: 0x7d589bed0565 v8::internal::Heap::PerformGarbageCollection(v8::internal::GarbageCollector, v8::internal::GarbageCollectionReason, char const*) [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">16: 0x7d589bed0ba1  [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">17: 0x7d589bed3a1c  [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">18: 0x7d589c7fbf47  [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span></pre>
+<pre class="term-body"><span class="tl mut">NewSpaceVisitor&gt;(v8::internal::PageMetadata*, v8::internal::EvacuateNewSpaceVisitor*) [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut"> 6: 0x7c4c0c4fbbdf v8::internal::Evacuator::RawEvacuatePage(v8::internal::MutablePageMetadata*) [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut"> 7: 0x7c4c0c4fc0a7 v8::internal::Evacuator::EvacuatePage(v8::internal::MutablePageMetadata*) [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut"> 8: 0x7c4c0c4fc599 v8::internal::PageEvacuationJob::Run(v8::JobDelegate*) [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut"> 9: 0x7c4c0c256b80 v8::platform::DefaultJobWorker::Run() [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">10: 0x7c4c0bd7746f  [/usr/lib/x86_64-linux-gnu/libnode.so.127]</span><span class="tl mut">11: 0x7c4c0aaa3dfa  [/usr/lib/x86_64-linux-gnu/libc.so.6]</span><span class="tl mut">12: 0x7c4c0ab375cc  [/usr/lib/x86_64-linux-gnu/libc.so.6]</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>✅</td><td>26.84s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
-<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-1uwbl13k/node_modules/@thrain/blackout-mcp/dist/mcp.mjs</code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>24.52s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-5qv5s77x/node_modules/@thrain/blackout-mcp/dist/mcp.mjs</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -110,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-23 13:29 UTC</p>
+generated 2026-12-24 08:24 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
