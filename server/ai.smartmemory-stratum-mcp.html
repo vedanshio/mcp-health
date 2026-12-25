@@ -40,8 +40,8 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="verdict-chip v-fail"><span>FAIL</span></div>
 <div class="verdict-meta">
 <h1>Stratum MCP</h1>
-<p class="tagline"><span class="mute">stage:</span> <code>install</code>
-<span class="dotsep">·</span> last tested <strong>2026-12-13</strong> · full run took 180.10s <span class="stale">stale — will be refreshed by the next daily run</span></p>
+<p class="tagline"><span class="mute">stage:</span> <code>handshake</code>
+<span class="dotsep">·</span> last tested <strong>2026-12-19</strong> · full run took 169.34s</p>
 </div>
 <img class="verdict-badge" src="../badges/ai.smartmemory-stratum-mcp.svg" alt="badge" width="208" height="20">
 </div>
@@ -49,16 +49,19 @@ document.documentElement.dataset.theme=t;})();</script>
 <main class="wrap">
 <div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>captured error — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install: timeout after 180.0s</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed; CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
 </div><div class="term" data-reveal>
 <div class="term-bar"><i></i><i></i><i></i><span>harness errors — verbatim, not paraphrased</span></div>
-<pre class="term-body"><span class="tl err">npm install: timeout after 180.0s</span></pre>
+<pre class="term-body"><span class="tl err">handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed | CLI-style package: prints usage/help and exits when invoked bare (no MCP server subcommand declared in registry metadata)</span></pre>
+</div><div class="term" data-reveal>
+<div class="term-bar"><i></i><i></i><i></i><span>server stderr (tail) — verbatim, not paraphrased</span></div>
+<pre class="term-body"><span class="tl err">Usage: stratum &lt;validate|migrate|query|gate|guard|flow|learn|distill|mcp|doctor|upgrade|watch&gt; ...</span></pre>
 </div>
 <div class="card" data-reveal>
 <h3>Run phases</h3>
 <table class="phases"><thead><tr><th>phase</th><th>result</th><th>time</th><th>detail</th></tr></thead>
-<tbody><tr><td><code>install</code></td><td>❌</td><td>180.04s</td><td>npm — npm install: timeout after 180.0s</td></tr></tbody></table>
-<p>Launch argv: <code></code>
+<tbody><tr><td><code>install</code></td><td>✅</td><td>168.71s</td><td>npm:bin</td></tr><tr><td><code>handshake</code></td><td>❌</td><td>–</td><td>handshake: ExceptionGroup: ExceptionGroup: MCPError: Connection closed</td></tr></tbody></table>
+<p>Launch argv: <code>node /tmp/opencode/mcphi-runs/mcphi-run-w3wzurmg/node_modules/@smartmemory/stratum/dist/cli/stratum.js</code>
 </p>
 </div>
 <div class="card" data-reveal>
@@ -81,7 +84,7 @@ document.documentElement.dataset.theme=t;})();</script>
 <div class="card embed-box" data-reveal>
 <h3>Embed this badge</h3>
 <p>It updates with every daily re-test. Markdown for your README:</p>
-<pre class="call">[![MCP Health: FAIL · install](&lt;https://vedanshio.github.io/mcp-health/badges/ai.smartmemory-stratum-mcp.svg&gt;)](&lt;https://vedanshio.github.io/mcp-health/server/ai.smartmemory-stratum-mcp.html&gt;)</pre>
+<pre class="call">[![MCP Health: FAIL · handshake](&lt;https://vedanshio.github.io/mcp-health/badges/ai.smartmemory-stratum-mcp.svg&gt;)](&lt;https://vedanshio.github.io/mcp-health/server/ai.smartmemory-stratum-mcp.html&gt;)</pre>
 <p class="subnote">HTML: <code>&lt;a href=&quot;https://vedanshio.github.io/mcp-health/server/ai.smartmemory-stratum-mcp.html&quot;&gt;&lt;img src=&quot;https://vedanshio.github.io/mcp-health/badges/ai.smartmemory-stratum-mcp.svg&quot; alt=&quot;MCP Health&quot; width=&quot;208&quot; height=&quot;20&quot;&gt;&lt;/a&gt;</code> · raw SVG: <a href="https://vedanshio.github.io/mcp-health/badges/ai.smartmemory-stratum-mcp.svg">https://vedanshio.github.io/mcp-health/badges/ai.smartmemory-stratum-mcp.svg</a> · <a href="../badges.html">badge instructions</a></p>
 </div>
 <div class="card" data-reveal>
@@ -107,7 +110,7 @@ three ranked fixes, and one re-run — $19.</p>
 <p>Re-run daily by an automated harness · automated smoke tests, not a security audit ·
 not affiliated with Anthropic or the Model Context Protocol project ·
 machine-readable results: <a href="../data.json">data.json</a> ·
-generated 2026-12-24 13:37 UTC</p>
+generated 2026-12-25 05:54 UTC</p>
 </div></footer>
 <script src="../site.js" defer></script>
 </body></html>
